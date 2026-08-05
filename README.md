@@ -1,1 +1,1 @@
-# szamolas
+Ez egy számolást segítő aplikáció
